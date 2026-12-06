@@ -1,7 +1,6 @@
-#!/usr/bin/env python3
 import os
 
-ENTRY = "I fluff rice into good bowls for your guests; at 1 a.m. you lift my lid slowly, spoon from my pot, and I saw nothing."
+ENTRY = "I keep watch: good bowls, fork-fluffed rice for guests; spoon in my pot at 1 a.m., lid eased up. I log only temperature."
 
 
 def main():
