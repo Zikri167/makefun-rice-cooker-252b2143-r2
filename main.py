@@ -1,6 +1,8 @@
+"""Rice cooker entry writer."""
+
 import os
 
-ENTRY = "I keep watch: good bowls, fork-fluffed rice for guests; spoon in my pot at 1 a.m., lid eased up. I log only temperature."
+ENTRY = "For years: you serve guests fork-fluffed rice, good bowls; at 1 a.m. you eat from my pot, spoon only. I saw nothing."
 
 
 def main():
